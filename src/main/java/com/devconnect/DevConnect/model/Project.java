@@ -94,7 +94,10 @@ public class Project {
     }
 
     public void setSkills(List<String> skills) {
-        this.skills = skills;
+        this.skills.clear();
+        if (skills != null) {
+            this.skills.addAll(skills);
+        }
     }
 
     public LocalDateTime getProjectCreatedAt() {
@@ -142,6 +145,9 @@ public class Project {
     }
 
     public void setTechStack(List<Skill> techStack) {
-        this.techStack = techStack;
+        this.techStack.clear();
+        if (techStack != null) {
+            this.techStack.addAll(techStack);
+        }
     }
 }
